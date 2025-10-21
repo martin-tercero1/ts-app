@@ -1,1 +1,1 @@
-TypeScript Foundations Course
+TypeScript Advanced Course
